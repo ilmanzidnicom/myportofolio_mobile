@@ -54,6 +54,9 @@ class ItemCard extends StatelessWidget {
             );
           }
           if (item.name == "Tambah Education History") {
+            final loggedIn = await ensureLoggedIn(context);
+            if (!loggedIn || !context.mounted) return;
+
             Navigator.push(
               context,
               MaterialPageRoute(

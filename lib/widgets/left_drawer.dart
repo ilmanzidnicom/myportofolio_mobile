@@ -36,6 +36,7 @@ class LeftDrawer extends StatelessWidget {
       title: 'Add Education History',
       icon: Icons.add_circle_outline,
       page: EducationHistoryFormPage(),
+      requiresAuth: true,
     ),
   ];
 
