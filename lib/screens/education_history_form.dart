@@ -52,7 +52,10 @@ class _EducationHistoryFormPageState extends State<EducationHistoryFormPage> {
     );
 
     try {
-      await context.read<ApiClient>().createEdHistory(newEdHistory, token: token);
+      await context.read<ApiClient>().createEdHistory(
+        newEdHistory,
+        token: token,
+      );
 
       if (!mounted) return;
 
@@ -107,7 +110,9 @@ class _EducationHistoryFormPageState extends State<EducationHistoryFormPage> {
         await ensureLoggedIn(context);
       } else {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Failed to create Education History: ${e.message}')),
+          SnackBar(
+            content: Text('Failed to create Education History: ${e.message}'),
+          ),
         );
       }
     } finally {

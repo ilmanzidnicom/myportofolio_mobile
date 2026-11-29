@@ -108,7 +108,9 @@ class _EdHistoryListScreenState extends State<EdHistoryListScreen> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         const SizedBox(height: 6),
-                        Text('${edhistory.startedAtYear} - ${edhistory.endedAtYear ?? 'Present'}',),
+                        Text(
+                          '${edhistory.startedAtYear} - ${edhistory.endedAtYear ?? 'Present'}',
+                        ),
                         const SizedBox(height: 4),
                         Text(edhistory.school),
                         const SizedBox(height: 4),
@@ -121,7 +123,7 @@ class _EdHistoryListScreenState extends State<EdHistoryListScreen> {
                         context,
                         MaterialPageRoute(
                           builder: (context) =>
-                              EdHistoryDetailScreen(edhistory: edhistory,),
+                              EdHistoryDetailScreen(edhistory: edhistory),
                         ),
                       );
                     },
