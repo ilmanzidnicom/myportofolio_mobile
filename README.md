@@ -4,6 +4,41 @@ NPM : 2506621951
 
 Kelas : PBP B
 
+# Instruksi Setup
+
+1. Clone repository:
+   ```bash
+   git clone https://github.com/ilmanzidnicom/myportofolio_mobile.git
+   cd myportofolio_mobile
+   ```
+
+2. Install Flutter SDK sesuai versi proyek:
+   ```bash
+   fvm install
+   ```
+
+3. Install dependencies:
+   ```bash
+   fvm flutter pub get
+   ```
+
+4. Generate JSON serialization code:
+   ```bash
+   fvm dart run build_runner build --delete-conflicting-outputs
+   ```
+
+5. Run the application:
+   ```bash
+   fvm flutter run -d chrome --dart-define=API_BASE_URL=https://ilman-zidni-myportofolio.pws.cs.ui.ac.id
+   ```
+
+## Backend
+
+- **Backend Repository:** https://github.com/ilmanzidnicom/myportofolio
+- **Deployed API:** https://ilman-zidni-myportofolio.pws.cs.ui.ac.id/api/v1/
+
+# Tugas
+
 ## Tugas 7
 
 1. *Widget Tree* adalah stuktur data hierarkis yang menentukan di mana setiap elemen harus ditempatkan. Elemen di flutter direpresentasikan sebagai widget. Widget dapat memiliki *parent* dan *child*, sehingga membentuk suatu struktur data *Tree*. Konsep struktur data elemen hierarkis ini mirip HTML.
